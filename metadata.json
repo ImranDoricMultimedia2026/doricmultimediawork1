@@ -1,0 +1,6 @@
+{
+  "name": "Doric Multimedia",
+  "description": "Doric Multimedia - Premiere Tally Certified Partner, Tally Software Solutions, Tally Capital, Tally Course & Enterprise IT Consulting",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
