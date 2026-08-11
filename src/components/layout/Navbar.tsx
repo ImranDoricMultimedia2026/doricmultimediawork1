@@ -38,7 +38,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenQuoteModal })
   const isTallyActive = ['/tally-software', '/tally-capital', '/tally-course', '/tally-xcelerator'].includes(currentPath);
 
   return (
-    <>
+    <div className="sticky top-0 z-50">
       {/* Top Banner Strip */}
       <div className="bg-stone-900 text-stone-300 text-xs py-1.5 px-4 sm:px-8 border-b border-stone-800 flex justify-between items-center z-50 relative">
         <div className="flex items-center gap-4">
@@ -63,7 +63,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onOpenQuoteModal })
 
       {/* Main Navigation Header */}
       <header
-        className={`sticky top-0 z-40 relative transition-all duration-300 ${
+        className={`relative transition-all duration-300 ${
           isScrolled
             ? 'glass-nav shadow-md py-3'
             : 'bg-white/95 backdrop-blur-md py-4 border-b border-stone-200/80'
